@@ -5,13 +5,14 @@ tags:
   - record
   - rock
   - single
+  - song
 keywords: Records, Singles
 sidebar: default
 permalink: 2020-05-07-he_knows_my_name.html
 summary: "A great song by Vivian Copeland"
 ---
 
-### He Knows My Key (Is Always In the Mailbox) - [Vivian Copeland](https://www.discogs.com/artist/1394833-Vivian-Copeland){:target="_blank"}
+### "He Knows My Key (Is Always In the Mailbox)" - [Vivian Copeland](https://www.discogs.com/artist/1394833-Vivian-Copeland){:target="_blank"}
 
 I first encountered this song on Spotify on an album called [UNDERGROUND OLDIES: VOLUME III](https://www.discogs.com/Various-Underground-Oldies-Volume-3/release/8531724){:target="_blank"} which is, unfortunately, no longer on Spotify.  You can find the song, however, on [YouTube](https://youtu.be/791FI_QKOcc){:target="_blank"}.  The song is credited to Ray Dahrouge and Billy Terrell and was released as a single on [D'Oro records](https://www.discogs.com/label/144318-DOro-Records){:target="_blank"}.  
 

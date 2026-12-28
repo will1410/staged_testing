@@ -2,6 +2,7 @@
 # If you are using the createtag script, don't leave a blank line at the end of this file.
 # In other words, the last line must be the last tag in the allowed-tags list.
 allowed-tags:
+  - acapella
   - album
   - aspen
   - best_of
@@ -34,6 +35,7 @@ allowed-tags:
   - rock
   - science_fiction
   - single
+  - song
   - star_trek
   - tas
   - thriller

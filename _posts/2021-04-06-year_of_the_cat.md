@@ -5,13 +5,14 @@ tags:
   - record
   - rock
   - single
+  - song
 keywords: Records, Singles
 sidebar: default
 permalink: 2021-04-06-year_of_the_cat.html
 summary: "A perfectly produced record"
 ---
 
-### Year of the Cat [Al Stewart](https://open.spotify.com/track/7MTX3vevnm41xuEoPxWT3j?si=f7c849e2a3d440e2){:target="_blank"}
+### "Year of the Cat" - [Al Stewart](https://open.spotify.com/track/7MTX3vevnm41xuEoPxWT3j?si=f7c849e2a3d440e2){:target="_blank"}
 
 I got my first radio when I was in the 5th grade.  It was a Panasonic flip number clock radio very similar to the one in GROUNDHOG DAY.  "Time Passages" was the brand new song by Al Stewart at the time, but "Year of the Cat" got a lot of airplay around the same time so I heard it almost as often as I heard "Time Passages."  I think "Year of the Cat" also featured in some locally produced "Arctic Cat" snowmobile commercials around that time.  They were probably unauthorized.
 

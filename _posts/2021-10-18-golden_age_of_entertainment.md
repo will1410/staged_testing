@@ -11,7 +11,7 @@ permalink: 2021-10-18-golden_age_of_entertainment.html
 summary: "An 8-track from the Cadilac"
 ---
 
-### **Readers Digest's Golden Age Of Entertainment** (A close approximation) [Various artists](https://open.spotify.com/playlist/6DiQcqNrttaaNcH3EkSEaM?si=a89fa0364b1c44ea){:target="_blank"}
+### *Readers Digest's Golden Age Of Entertainment* (A close approximation) - [Various artists](https://open.spotify.com/playlist/6DiQcqNrttaaNcH3EkSEaM?si=a89fa0364b1c44ea){:target="_blank"}
 
 In 1979, my father bought a 1972 Cadillac Coupe de Ville.  5000 pounds of beige steel with a 7.7 liter engine that produced 220 horsepower and (according to the factory) had a top speed of 119 miles per hour.  (I got my dad's Caddilac up to 130, but that's probably a different story.)  Anyway, this was the first car my parents *ever* owned that had more to it than an AM radio.  This car boasted an AM/FM radio with an 8-track player.
 

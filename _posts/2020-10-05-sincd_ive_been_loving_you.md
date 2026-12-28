@@ -4,14 +4,14 @@ tags:
   - music
   - record
   - rock
-  - single
-keywords: Records, Singles
+  - song
+keywords: Records, Songs
 sidebar: default
 permalink: 2020-10-05-sincd_ive_been_loving_you.html
 summary: "One of my favorite Led Zeppelin songs"
 ---
 
-### Since I've Been Loving You [Led Zeppelin](https://open.spotify.com/track/27Mq86KAZ9O4V6DQ6gbSR9?si=P25k-SOiSZK49aEshDkmgg){:target="_blank"}
+### "Since I've Been Loving You" - [Led Zeppelin](https://open.spotify.com/track/27Mq86KAZ9O4V6DQ6gbSR9?si=P25k-SOiSZK49aEshDkmgg){:target="_blank"}
 
 Today is the 50th anniversary of the release of LED ZEPPELIN III which I have owned since about 1983 or 1984.  I got a bunch of Led Zeppelin albums when I was in high school from the Columbia Record and Tape Club and this song has always been one of my favorites on this album.  The song was written by     John Paul Jones, Jimmy Page, and Robert Plant.
 
