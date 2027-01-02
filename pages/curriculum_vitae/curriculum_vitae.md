@@ -198,6 +198,7 @@ Prior to working in libraries I worked in various restaurant and driving jobs in
     [Video recording](https://youtu.be/HTl3sITWaz0?si=TuWwnbmrcAskdHJG) <br>
     [Accompanying webpage](https://www.google.com/url?q=https://will1410.github.io/presentations/very.very.basic.jQuery.html) <br> <br>
 
+
 ### koha-US 2020 (Online only conference)
 
   - Keynote - Luck isn't enough <br>
@@ -214,8 +215,8 @@ Prior to working in libraries I worked in various restaurant and driving jobs in
   - Between 2007 and 2015 I wrote 29 short articles for a weekly column that the library had in the [**Moscow Pullman Daily News**](https://www.dnews.com/) related to library services at the Latah County Library District. 
   - [Click to access these articles](tag_dn.html)
 
-## Volunteering
 
+## Volunteering
 
 -  Conference committee member <br>
     koha-US <br>
